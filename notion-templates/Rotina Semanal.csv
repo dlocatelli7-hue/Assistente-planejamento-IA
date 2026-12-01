@@ -1,0 +1,8 @@
+Bloco de Rotina,Dia da Semana,Horario,Duracao (h),Tipo de Energia,Foco da Sessao,Objetivo Vinculado,Ativo
+"Bloco Técnico Profundo - Noite 1",Segunda-feira,19:30 - 21:00,1.5,Alta,"Estudo ativo e codificação de conceitos novos",Transição para Desenvolvedor(a) Front-end Júnior com portfólio publicado e 15 candidaturas qualificadas,Sim
+"Bloco Prático - Noite 2",Terça-feira,19:30 - 21:00,1.5,Alta,"Desenvolvimento contínuo dos projetos de portfólio",Transição para Desenvolvedor(a) Front-end Júnior com portfólio publicado e 15 candidaturas qualificadas,Sim
+"Bloco Leve - Revisão e Documentação",Quarta-feira,20:00 - 21:00,1.0,Média,"Escrever README, revisar código antigo e organizar notas",Transição para Desenvolvedor(a) Front-end Júnior com portfólio publicado e 15 candidaturas qualificadas,Sim
+"Bloco Prático - Noite 3",Quinta-feira,19:30 - 21:00,1.5,Alta,"Resolução de exercícios e avanço no projeto da semana",Transição para Desenvolvedor(a) Front-end Júnior com portfólio publicado e 15 candidaturas qualificadas,Sim
+"Bloco Flexível / Buffer",Sexta-feira,19:00 - 20:30,1.5,Baixa,"Recuperar bloco perdido na semana ou descansar se tudo estiver em dia",Transição para Desenvolvedor(a) Front-end Júnior com portfólio publicado e 15 candidaturas qualificadas,Sim
+"Sprint de Sábado",Sábado,09:00 - 11:30,2.5,Alta,"Fechar entregável da semana e fazer deploy no GitHub",Transição para Desenvolvedor(a) Front-end Júnior com portfólio publicado e 15 candidaturas qualificadas,Sim
+"Revisão Semanal com IA",Domingo,18:00 - 18:30,0.5,Baixa,"Rodar habilidade de revisão e planejar a semana seguinte",Transição para Desenvolvedor(a) Front-end Júnior com portfólio publicado e 15 candidaturas qualificadas,Sim
